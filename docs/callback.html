@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Anmeldung</title>
+<style>body{font:17px/1.5 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px}code{display:block;word-break:break-all;background:#f2f2f5;padding:14px;border-radius:10px;font-size:15px}button{font:inherit;padding:10px 18px;border:0;border-radius:10px;background:#00a0ab;color:#fff;margin-top:10px;cursor:pointer}</style></head>
+<body><h1>Fast geschafft</h1><p id="msg">Kopiere diesen Code zurück ins Einrichtungs-Fenster:</p><code id="c"></code><button id="b">Code kopieren</button>
+<script>const q=new URLSearchParams(location.search),c=q.get('code');
+if(c){document.getElementById('c').textContent=c}else{document.getElementById('msg').textContent='Kein Code erhalten: '+(q.get('error_description')||q.get('error')||'unbekannt');document.getElementById('b').hidden=true}
+document.getElementById('b').onclick=()=>navigator.clipboard.writeText(c).then(()=>document.getElementById('b').textContent='Kopiert')</script></body></html>
