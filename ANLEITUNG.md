@@ -10,7 +10,7 @@ Upload und ob deine Like-, Kommentar-, Share- und Save-Rate höher oder niedrige
 
 ---
 
-## 1. GitHub-Repository anlegen
+## 1. GitHub-Repository anlegen  ✅ erledigt (Repo JustBlad/video-ranking, Pages ist an)
 
 1. Kostenloses Konto auf https://github.com erstellen (falls noch nicht vorhanden).
 2. Oben rechts **+ → New repository**: Name z. B. `video-ranking`, **Public** auswählen und **Create** drücken.
@@ -19,8 +19,8 @@ Upload und ob deine Like-, Kommentar-, Share- und Save-Rate höher oder niedrige
 3. Lade den Inhalt dieses Ordners hoch (ich kann das auch für dich machen, siehe unten).
 4. Im Repo: **Settings → Pages → Branch: `main`, Ordner `/docs` → Save**.
    Nach ca. 1 Minute ist dein Dashboard erreichbar unter
-   `https://DEIN-NAME.github.io/video-ranking/`
-   Die Anmelde-Seite liegt dann unter `https://DEIN-NAME.github.io/video-ranking/callback.html`.
+   https://justblad.github.io/video-ranking/
+   Die Anmelde-Seite liegt dann unter `https://justblad.github.io/video-ranking/callback.html`.
    Das ist deine **Redirect URI**, du brauchst sie gleich.
 
 ## 2. TikTok-Entwickler-App

@@ -182,6 +182,9 @@ def merge(data, platform, items, now):
 
 
 def main():
+    if not os.environ.get("TOKEN_KEY", "").strip() or not TOK.exists():
+        print("Noch nicht eingerichtet (TOKEN_KEY oder state/tokens.enc fehlt) - nichts zu tun.")
+        return
     f = fernet()
     tokens = load_tokens(f)
     data = json.loads(DATA.read_text("utf-8")) if DATA.exists() else {"videos": {}}
@@ -215,8 +218,6 @@ def main():
     DATA.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")
     for e in errors:
         print("FEHLER", e, file=sys.stderr)
-    if not tokens:
-        sys.exit("Keine Zugangsdaten in state/tokens.enc - erst tracker/setup.py ausfuehren.")
     if errors:
         sys.exit(1)
 
